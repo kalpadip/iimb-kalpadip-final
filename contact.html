@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Location — Bean Fact'ry</title>
+  <meta name="description" content="Find Bean Fact'ry's address, opening hours, phone number, Google Maps directions and contact form.">
+  <meta property="og:title" content="Contact & Location — Bean Fact'ry">
+  <meta property="og:description" content="Find Bean Fact'ry's address, opening hours, phone number, Google Maps directions and contact form.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/hero.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand-wordmark" href="index.html"><img src="images/Bean Fact’ry Coffee House Logo.png" alt="logo"></a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Toggle navigation menu">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav class="site-nav" id="primary-navigation" aria-label="Primary Navigation">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html">Home</a></li>
+          <li><a class="site-nav__link" href="about.html">About</a></li>
+          <li><a class="site-nav__link" href="menu.html">Menu</a></li>
+          <li><a class="site-nav__link" href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+        <div class="site-nav__cta">
+          <a class="btn btn--primary btn--sm" href="reservation.html">Reserve a Table</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Find Us</span>
+        <h1>Visit &amp; Contact</h1>
+        <div class="gold-divider" aria-hidden="true"><span>&#10022;</span></div>
+        <p>
+          Drop by for a fresh cup, call us for takeaway or private table inquiries, or send a note below.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact-grid">
+          <div>
+            <span class="eyebrow">Cafe Details</span>
+            <h2>We would love to welcome you.</h2>
+            <ul class="contact-list">
+              <li>
+                <strong>Address</strong>
+                <span>Assam - Agartala Rd, opp. Tarun Sangha Club, Dhaleswar, Agartala, Tripura, 799004</span><br>
+                <a href="https://maps.app.goo.gl/X9dTCRcu4DKtQ8FMA" target="_blank" rel="noopener noreferrer" style="color: var(--color-caramel); font-weight: 500;">
+                  Open in Google Maps &rarr;
+                </a>
+              </li>
+              <li>
+                <strong>Opening Hours</strong>
+                <span>12:30–10 PM Everyday</span>
+              </li>
+              <li>
+                <strong>Phone &amp; WhatsApp</strong>
+                <span>+91 9862975896</span>
+              </li>
+            </ul>
+
+            <div class="btn-group">
+              <a class="btn btn--outline btn--sm" href="https://www.instagram.com/_beanfactry/" target="_blank" rel="noopener noreferrer">Instagram</a>
+              <a class="btn btn--outline btn--sm" href="https://www.swiggy.com/city/agartala/bean-factry-hgb-road-rest1361916" target="_blank" rel="noopener noreferrer">Swiggy</a>
+            </div>
+          </div>
+
+          <div class="classical-box">
+            <h3>Send Us a Note</h3>
+            <p>Have a question about group bookings, allergens or catering? Write to us directly.</p>
+
+            <form id="contact-form" method="POST" novalidate>
+              <div class="form-grid">
+                <div class="form-group form-group--full">
+                  <label class="form-label" for="contact-name">Your Name <span>*</span></label>
+                  <input class="form-control" type="text" id="contact-name" name="name" required autocomplete="name">
+                </div>
+
+                <div class="form-group form-group--full">
+                  <label class="form-label" for="contact-email">Email Address <span>*</span></label>
+                  <input class="form-control" type="email" id="contact-email" name="email" required autocomplete="email">
+                </div>
+
+                <div class="form-group form-group--full">
+                  <label class="form-label" for="contact-message">Message <span>*</span></label>
+                  <textarea class="form-control" id="contact-message" name="message" rows="4" required></textarea>
+                </div>
+              </div>
+
+              <div class="btn-group" style="margin-top: 1.5rem;">
+                <button class="btn btn--primary" type="submit">Send Message</button>
+              </div>
+
+              <div class="form-status" id="contact-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+
+        <div class="map-wrapper reveal">
+          <iframe
+            title="Bean Fact'ry Location on Google Maps"
+            src="https://maps.google.com/maps?q=Bean%20Fact'ry&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <aside class="floating-order" aria-label="Order Online">
+    <span class="floating-order__label">Order</span>
+    <a class="floating-order__link" href="https://www.swiggy.com/city/agartala/bean-factry-hgb-road-rest1361916" target="_blank" rel="noopener noreferrer">Swiggy</a>
+  </aside>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand-wordmark" href="index.html"><img src="images/two Logo.png" alt="Footer Logo of Bean Fact'ry" loading="lazy"></a>
+          <p style="margin-top: 0.75rem;">
+            A warm, unhurried neighbourhood cafe for thoughtfully roasted coffee, comforting plates and handcrafted desserts.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Visit Us</h2>
+          <p>Assam - Agartala Rd, opp. Tarun Sangha Club, Dhaleswar, Agartala, Tripura, 799004</p>
+          <p>
+            <a href="https://maps.app.goo.gl/X9dTCRcu4DKtQ8FMA" target="_blank" rel="noopener noreferrer">
+              View on Google Maps &rarr;
+            </a>
+          </p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Opening Hours</h2>
+          <p>12:30–10 PM</p>
+          <p>Phone / WhatsApp:<br>9862975896</p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Connect &amp; Order</h2>
+          <ul class="footer-links">
+            <li><a href="https://www.instagram.com/_beanfactry/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="https://www.swiggy.com/city/agartala/bean-factry-hgb-road-rest1361916" target="_blank" rel="noopener noreferrer">Order on Swiggy</a></li>
+            <li><a href="reservation.html">Reserve a Table</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Crafted with warmth &amp; freshly roasted beans.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/reservation.js"></script>
+</body>
+</html>

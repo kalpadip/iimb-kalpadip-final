@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reserve a Table — Bean Fact'ry</title>
+  <meta name="description" content="Book your table at Bean Fact'ry online or confirm instantly via WhatsApp.">
+  <meta property="og:title" content="Reserve a Table — Bean Fact'ry">
+  <meta property="og:description" content="Book your table at Bean Fact'ry online or confirm instantly via WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/hero.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand-wordmark" href="index.html"><img src="images/Bean Fact’ry Coffee House Logo.png" alt="logo"></a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Toggle navigation menu">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav class="site-nav" id="primary-navigation" aria-label="Primary Navigation">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html">Home</a></li>
+          <li><a class="site-nav__link" href="about.html">About</a></li>
+          <li><a class="site-nav__link" href="menu.html">Menu</a></li>
+          <li><a class="site-nav__link" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="site-nav__cta">
+          <a class="btn btn--primary btn--sm" href="reservation.html" aria-current="page">Reserve a Table</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Table Bookings</span>
+        <h1>Reserve a Table</h1>
+        <div class="gold-divider" aria-hidden="true"><span>&#10022;</span></div>
+        <p>
+          Planning a weekend brunch, a catch-up with friends or a quiet corner to work? Reserve ahead and we will have your table ready.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container container--narrow">
+        <div class="classical-box">
+          <form id="reservation-form" method="POST" novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label class="form-label" for="res-name">Full Name <span>*</span></label>
+                <input class="form-control" type="text" id="res-name" name="name" placeholder="Your full name" required autocomplete="name">
+                <span class="form-error" id="err-name" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="res-phone">Phone / WhatsApp Number <span>*</span></label>
+                <input class="form-control" type="tel" id="res-phone" name="phone" placeholder="+91 98765 43210" required autocomplete="tel">
+                <span class="form-error" id="err-phone" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="res-email">Email Address <span>*</span></label>
+                <input class="form-control" type="email" id="res-email" name="email" placeholder="you@example.com" required autocomplete="email">
+                <span class="form-error" id="err-email" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="res-guests">Number of Guests <span>*</span></label>
+                <select class="form-control" id="res-guests" name="guests" required>
+                  <option value="">Select guests</option>
+                  <option value="1 Guest">1 Guest</option>
+                  <option value="2 Guests">2 Guests</option>
+                  <option value="3 Guests">3 Guests</option>
+                  <option value="4 Guests">4 Guests</option>
+                  <option value="5 Guests">5 Guests</option>
+                  <option value="6 Guests">6 Guests</option>
+                  <option value="7+ Guests (Group Table)">7+ Guests (Group Table)</option>
+                </select>
+                <span class="form-error" id="err-guests" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="res-date">Preferred Date <span>*</span></label>
+                <input class="form-control" type="date" id="res-date" name="date" required>
+                <span class="form-error" id="err-date" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="res-time">Preferred Time <span>*</span></label>
+                <select class="form-control" id="res-time" name="time" required>
+                  <option value="">Select time slot</option>
+                  <option value="12:30 PM">12:30 PM</option>
+                  <option value="01:00 PM">01:00 PM</option>
+                  <option value="02:00 PM">02:00 PM</option>
+                  <option value="03:00 PM">03:00 PM</option>
+                  <option value="04:00 PM">04:00 PM</option>
+                  <option value="05:00 PM">05:00 PM</option>
+                  <option value="06:00 PM">06:00 PM</option>
+                  <option value="07:00 PM">07:00 PM</option>
+                  <option value="08:00 PM">08:00 PM</option>
+                  <option value="09:00 PM">09:00 PM</option>
+                  <option value="10:00 PM">10:00 PM</option>
+                </select>
+                <span class="form-error" id="err-time" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group form-group--full">
+                <label class="form-label" for="res-occasion">Occasion (Optional)</label>
+                <select class="form-control" id="res-occasion" name="occasion">
+                  <option value="">Casual Visit / Coffee &amp; Work</option>
+                  <option value="Catch-up with Friends">Catch-up with Friends</option>
+                  <option value="Family Meal">Family Meal</option>
+                  <option value="Birthday / Celebration">Birthday / Celebration</option>
+                  <option value="Business / Study Meeting">Business / Study Meeting</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+
+              <div class="form-group form-group--full">
+                <label class="form-label" for="res-requests">Special Requests (Optional)</label>
+                <textarea class="form-control" id="res-requests" name="requests" rows="3" placeholder="Quiet corner near a power socket, high chair, dietary allergies, etc."></textarea>
+              </div>
+            </div>
+
+            <div class="btn-group" style="margin-top: 2rem;">
+              <button class="btn btn--primary" type="submit">Submit Reservation</button>
+              <button class="btn btn--gold" type="button" id="whatsapp-confirm-btn">Confirm on WhatsApp</button>
+            </div>
+
+            <div class="form-status" id="reservation-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <aside class="floating-order" aria-label="Order Online">
+    <span class="floating-order__label">Order</span>
+    <a class="floating-order__link" href="https://www.swiggy.com/city/agartala/bean-factry-hgb-road-rest1361916" target="_blank" rel="noopener noreferrer">Swiggy</a>
+  </aside>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand-wordmark" href="index.html"><img src="images/two Logo.png" alt="Footer Logo of Bean Fact'ry" loading="lazy"></a>
+          <p style="margin-top: 0.75rem;">
+            A warm, unhurried neighbourhood cafe for thoughtfully roasted coffee, comforting plates and handcrafted desserts.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Visit Us</h2>
+          <p>Assam - Agartala Rd, opp. Tarun Sangha Club, Dhaleswar, Agartala, Tripura, 799004</p>
+          <p>
+            <a href="https://maps.app.goo.gl/X9dTCRcu4DKtQ8FMA" target="_blank" rel="noopener noreferrer">
+              View on Google Maps &rarr;
+            </a>
+          </p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Opening Hours</h2>
+          <p>12:30–10 PM</p>
+          <p>Phone / WhatsApp:<br>9862975896</p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Connect &amp; Order</h2>
+          <ul class="footer-links">
+            <li><a href="https://www.instagram.com/_beanfactry/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="https://www.swiggy.com/city/agartala/bean-factry-hgb-road-rest1361916" target="_blank" rel="noopener noreferrer">Order on Swiggy</a></li>
+            <li><a href="reservation.html">Reserve a Table</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Crafted with warmth &amp; freshly roasted beans.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/reservation.js"></script>
+</body>
+</html>
